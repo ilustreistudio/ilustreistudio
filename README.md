@@ -1,16 +1,27 @@
-## Hi there 👋
+# ✨ Ilustrei Studio – Criatividade em cada detalhe digital ✨  
 
-<!--
-**ilustreistudio/ilustreistudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bem-vindo(a) ao **Ilustrei Studio**!  
+Transformamos ideias em **produtos digitais** que inspiram, encantam e impulsionam negócios criativos.  
 
-Here are some ideas to get you started:
+Nossa especialidade está no desenvolvimento de arquivos e soluções digitais para:  
+🎨 Papelaria personalizada  
+👕 Sublimação  
+📒 Encadernação  
+📦 Cartonagem  
+✏️ Ilustração  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 O que você encontra por aqui
+- Recursos digitais otimizados para o dia a dia do artesanato criativo.  
+- Automação e soluções para **e-commerce e personalização de produtos**.  
+- Projetos open source e colaborações para fortalecer a comunidade criativa.  
+
+---
+
+## 💡 Nosso propósito
+Facilitar o caminho de quem deseja **transformar arte em negócio e criatividade em resultados**.  
+
+---
+
+🔗 **Conheça nossa loja:** [ilustreistudio.com](https://ilustreistudio.com)  
